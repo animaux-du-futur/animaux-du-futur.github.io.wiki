@@ -1,1 +1,1 @@
-Welcome to the animaux-du-futur.github.io wiki!
+Wiki du site des Animaiux du Futur
